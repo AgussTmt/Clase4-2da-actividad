@@ -1,0 +1,80 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#contenedor {
+   min-height: 100%;
+}
+#cabecera {
+    height: 100px;
+}
+
+#cabecera figure {
+    margin: 0;      
+    height: 80%;   
+}
+#menu {
+float: left;
+width: 15%;
+}           
+#contenido {
+float: left;
+width: 85%;
+}
+#pie {
+clear: both;
+}
+
+#LogoUAI {
+    height: 100%; 
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.grammarError {
+    text-decoration: underline wavy red; 
+}
+
+.negrita {
+    font-weight: bold;
+}
+
+.Subrayado {
+    text-decoration: underline;
+}
+
+#bgverde {
+    background-color: limegreen; 
+    color: black;
+}
+
+#bgAmarillo {
+    background-color: yellow;
+}
+
+#bgCeleste {
+    background-color: lightblue;
+}
+
+
+#textoCeleste {
+    color: blue; 
+    text-decoration: underline wavy red;
+}
+
+#ColorRojo, #ColorRed {
+    color: red;
+}
+
+
+#Subtitulo {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#Tachado {
+    text-decoration: line-through;
+}
+
